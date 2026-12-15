@@ -1,0 +1,10 @@
+description "3D geometry types Point3_, Tri_, Vol_/Size3_, Cub_ (moved from BazaarCore Core/Ext)\377";
+
+uses
+	Core,
+	Core/Ext;
+
+file
+	AGENTS.md,
+	Cuboid.h,
+	CuboidGeom.h;

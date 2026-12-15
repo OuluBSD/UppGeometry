@@ -10,7 +10,8 @@ uses
 	plugin/Eigen,
 	plugin/mikktspace,
 	Draw,
-	Draw/Extensions;
+	Draw/Extensions,
+	Core/Cuboid;
 
 uses(!UWP) plugin/tiny_gltf;
 

@@ -23,6 +23,7 @@
 
 #include <Draw/Draw.h>
 #include <Draw/Extensions/Extensions.h>
+#include <Core/Cuboid/Cuboid.h>
 #include <Core/Ext/MathNumeric.h>
 
 NAMESPACE_UPP

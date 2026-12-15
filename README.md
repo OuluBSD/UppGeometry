@@ -12,6 +12,7 @@ Part of the [OuluBSD](https://github.com/OuluBSD) project.
 
 | Component | Capabilities |
 |---|---|
+| **3D value types** | `Core/Cuboid`: `Point3`/`Point3f`, `Size3`/`Volf`, `Cub`/`Cubf`, `Tri` (moved from BazaarCore; included by `Geometry`) |
 | **Vectors & Matrices** | `vec2`, `vec3`, `vec4`, `mat3`, `mat4`, SIMD/FastMath routines, coordinate frame conversions |
 | **Quaternions** | `quat` rotation representation, slerp interpolation, conjugate/inverse, matrix conversions |
 | **Bounding Volumes** | `BoundingBox` (AABB), sphere, frustum culling and containment testing |

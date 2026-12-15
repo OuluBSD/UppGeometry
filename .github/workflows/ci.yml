@@ -112,6 +112,8 @@ jobs:
           ./bin/GeometryCheck
           uppbuilder tests/ProgDrawCheck -m ${{ matrix.bm }} --bazaarcore "$GITHUB_WORKSPACE/BazaarCore" -v
           ./bin/ProgDrawCheck
+          uppbuilder tests/CuboidCheck -m ${{ matrix.bm }} --bazaarcore "$GITHUB_WORKSPACE/BazaarCore" -v
+          ./bin/CuboidCheck
 
   build-windows:
     name: Windows (windows-latest - MSVC)
@@ -224,3 +226,7 @@ jobs:
           uppbuilder.exe tests/ProgDrawCheck -m MSVS22x64 --bazaarcore "%GITHUB_WORKSPACE%\BazaarCore" -v
           if errorlevel 1 exit /b 1
           bin\ProgDrawCheck.exe
+          if errorlevel 1 exit /b 1
+          uppbuilder.exe tests/CuboidCheck -m MSVS22x64 --bazaarcore "%GITHUB_WORKSPACE%\BazaarCore" -v
+          if errorlevel 1 exit /b 1
+          bin\CuboidCheck.exe

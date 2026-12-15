@@ -1,0 +1,5 @@
+description "Checks the 3D value types of Core/Cuboid (Point3f, Volf, Cubf, Tri, TypeIdClass)\377";
+
+uses Core, Core/Cuboid;
+file CuboidCheck.cpp;
+mainconfig "" = "";
