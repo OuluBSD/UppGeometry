@@ -2,6 +2,12 @@
 
 Code moved here from other OuluBSD repositories.
 
+## Ctrl/Xform3D (2026-12-15)
+
+`uppsrc/Ctrl/Xform3D` and its `Xform3DTest` moved from OuluBSD/BazaarCore 759d679
+`uppsrc/Ctrl/Xform3D`. The optional package uses `CtrlCore`, `Geometry` and `Painter`;
+its public header keeps the Geometry dependency private to the implementation file.
+
 ## Draw/ProgDraw (2026-12-15)
 
 `uppsrc/Draw/ProgDraw` (ProgPainter, TriangulatePointf, GetPointOffsets, ProgDraw) moved from

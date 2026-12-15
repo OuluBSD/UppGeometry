@@ -114,6 +114,8 @@ jobs:
           ./bin/ProgDrawCheck
           uppbuilder tests/CuboidCheck -m ${{ matrix.bm }} --bazaarcore "$GITHUB_WORKSPACE/BazaarCore" -v
           ./bin/CuboidCheck
+          uppbuilder uppsrc/Ctrl/Xform3D/Xform3DTest -m ${{ matrix.bm }} --bazaarcore "$GITHUB_WORKSPACE/BazaarCore" -v
+          ./bin/Xform3DTest
 
   build-windows:
     name: Windows (windows-latest - MSVC)
@@ -230,3 +232,8 @@ jobs:
           uppbuilder.exe tests/CuboidCheck -m MSVS22x64 --bazaarcore "%GITHUB_WORKSPACE%\BazaarCore" -v
           if errorlevel 1 exit /b 1
           bin\CuboidCheck.exe
+          if errorlevel 1 exit /b 1
+          uppbuilder.exe uppsrc/Ctrl/Xform3D/Xform3DTest -m MSVS22x64 --bazaarcore "%GITHUB_WORKSPACE%\BazaarCore" -v
+          if errorlevel 1 exit /b 1
+          bin\Xform3DTest.exe
+          if errorlevel 1 exit /b 1

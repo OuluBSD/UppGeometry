@@ -22,6 +22,7 @@ Part of the [OuluBSD](https://github.com/OuluBSD) project.
 | **Asset Importers** | Embedded `assimp` and `tiny_gltf` supporting FBX, glTF 2.0, OBJ, Collada, 3DS, etc. |
 | **Numeric Optimization** | Header-only `GeneticOptimizer` and Eigen 3 integration |
 | **Recorded drawing** | `Draw/ProgDraw`: `ProgPainter` records Draw operations into a `DrawCommand` program (`Draw/Extensions`); `ProgDraw` replays it into an `Image` |
+| **3D transform control** | `Ctrl/Xform3D`: perspective projection and warped image drawing built on `Geometry` |
 
 ---
 
