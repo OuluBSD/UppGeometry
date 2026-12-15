@@ -13,7 +13,7 @@ CONSOLE_APP_MAIN
 	Volf v(2, 3, 4);
 	Check(v.cx == 2 && v.cy == 3 && v.cz == 4, "Volf components");
 	Cubf q(0, 0, 0, 2, 3, 4);
-	Check(q.right == 2 && q.bottom == 3 && q.far == 4 && !q.IsEmpty(), "Cubf bounds");
+	Check(q.right == 2 && q.bottom == 3 && q.GetDepth() == 4 && !q.IsEmpty(), "Cubf bounds");
 	Check(FirstCorner(q) == Point3f(0, 0, 0), "FirstCorner(Cubf)");
 	Check(FirstCorner(Rect(5, 6, 7, 8)) == Point(5, 6), "FirstCorner(Rect) from Core/Ext");
 	Check(Point3_<int>::TypeIdClass() == TypeCls(typeid(Point3_<int>)), "Point3_ TypeIdClass");
