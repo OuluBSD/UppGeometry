@@ -5,6 +5,4 @@ uses
 file
 	Xform3DTest.cpp;
 
-mainconfig
-	"" = "GUI",
-	"" = "GUI USEMALLOC";
+mainconfig "" = "";
