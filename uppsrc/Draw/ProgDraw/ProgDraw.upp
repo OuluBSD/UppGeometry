@@ -1,0 +1,16 @@
+description "Recorded Draw programs: ProgPainter (Draw -> DrawCommand list) and ProgDraw\377";
+
+uses
+	Draw,
+	Painter,
+	Draw/Extensions;
+
+uses(GUI) CtrlCore;
+
+file
+	AGENTS.md,
+	ProgDraw.h,
+	ProgPainter.h,
+	ProgPainter.cpp,
+	ProgDraw.cpp;
+

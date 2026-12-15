@@ -110,6 +110,8 @@ jobs:
           cd UppGeometry
           uppbuilder tests/GeometryCheck -m ${{ matrix.bm }} --bazaarcore "$GITHUB_WORKSPACE/BazaarCore" -v
           ./bin/GeometryCheck
+          uppbuilder tests/ProgDrawCheck -m ${{ matrix.bm }} --bazaarcore "$GITHUB_WORKSPACE/BazaarCore" -v
+          ./bin/ProgDrawCheck
 
   build-windows:
     name: Windows (windows-latest - MSVC)
@@ -218,3 +220,7 @@ jobs:
           cd UppGeometry
           uppbuilder.exe tests/GeometryCheck -m MSVS22x64 --bazaarcore "%GITHUB_WORKSPACE%\BazaarCore" -v
           bin\GeometryCheck.exe
+          if errorlevel 1 exit /b 1
+          uppbuilder.exe tests/ProgDrawCheck -m MSVS22x64 --bazaarcore "%GITHUB_WORKSPACE%\BazaarCore" -v
+          if errorlevel 1 exit /b 1
+          bin\ProgDrawCheck.exe

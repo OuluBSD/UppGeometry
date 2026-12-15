@@ -1,0 +1,5 @@
+description "Headless check: ProgPainter records Draw ops into a DrawCommand program and ProgDraw replays it into an Image\377";
+
+uses Core, Draw/ProgDraw;
+file ProgDrawCheck.cpp;
+mainconfig "" = "";

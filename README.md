@@ -20,6 +20,7 @@ Part of the [OuluBSD](https://github.com/OuluBSD) project.
 | **Mesh & Models** | Multi-material `Model`, `Mesh`, vertex buffers, tangent calculation via MikkTSpace |
 | **Asset Importers** | Embedded `assimp` and `tiny_gltf` supporting FBX, glTF 2.0, OBJ, Collada, 3DS, etc. |
 | **Numeric Optimization** | Header-only `GeneticOptimizer` and Eigen 3 integration |
+| **Recorded drawing** | `Draw/ProgDraw`: `ProgPainter` records Draw operations into a `DrawCommand` program (`Draw/Extensions`); `ProgDraw` replays it into an `Image` |
 
 ---
 
