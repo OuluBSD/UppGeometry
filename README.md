@@ -23,6 +23,17 @@ Part of the [OuluBSD](https://github.com/OuluBSD) project.
 | **Numeric Optimization** | Header-only `GeneticOptimizer` and Eigen 3 integration |
 | **Recorded drawing** | `Draw/ProgDraw`: `ProgPainter` records Draw operations into a `DrawCommand` program (`Draw/Extensions`); `ProgDraw` replays it into an `Image` |
 | **3D transform control** | `Ctrl/Xform3D`: perspective projection and warped image drawing built on `Geometry` |
+| **Optional GUI backend** | `SDL2GUI3D`: SDL2/OpenGL `CtrlCore` backend layered on BazaarCore's `VirtualGui3D` |
+
+### Optional SDL2GUI3D backend
+
+`SDL2GUI3D` is an optional GUI backend in UppGeometry. It depends on SDL2 and OpenGL and uses BazaarCore's `CtrlCore`, `GLDraw` and `VirtualGui3D` APIs. BazaarCore remains optional for UppGeometry consumers that do not select this backend; when building the SDL2GUI3D check, pass the BazaarCore checkout to UppBuilder:
+
+```bash
+uppbuilder tests/SDL2GUI3DCheck -m CLANG --bazaarcore /path/to/BazaarCore -v
+```
+
+CI compiles the backend check on Linux, macOS and Windows. This is a compile/link check only; it does not verify interactive Windows runtime behavior.
 
 ---
 
