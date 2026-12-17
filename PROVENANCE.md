@@ -23,3 +23,14 @@ OuluBSD/BazaarCore 2a8cdae `uppsrc/Core/Ext/{Cuboid.h,CuboidGeom.h}` and the shi
 (FirstCorner primary template, GetSignedArea, Intersect, IsColliding) stay in BazaarCore
 `Core/Ext/GeomExt.h`. Changes: own include guards; TypeIdClass of Tri_ and Cub_ now returns
 their own type (it returned Point3_<T>). Geometry uses and includes the package.
+
+## SDL2GUI3D (2026-12-17)
+
+`uppsrc/SDL2GUI3D/` moved from OuluBSD/BazaarCore commit `647aaba`; trailing spaces/tabs
+were stripped from the imported source files without behavior changes. The compile-check
+and its main-hook assertions came from the same commit; the harness was narrowed from `CtrlLib`
+to `CtrlCore` because it uses no controls and only verifies backend selection and
+`GUI_APP_MAIN_HOOK`. The optional backend uses SDL2/OpenGL plus BazaarCore's `CtrlCore`,
+`GLDraw` and `VirtualGui3D` APIs. BazaarCore retains only the flag-gated `CtrlCore.patch`
+integration hook; it is not a package dependency of UppGeometry as a whole. CI compiles and
+links the backend but does not exercise interactive runtime behavior.
